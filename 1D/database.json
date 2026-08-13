@@ -1,8 +1,8 @@
 {
     "Datasets":[
     {
-        "Name": "",
-        "Identification": "",
+        "Name": "SoyFACE Fumigation ",
+        "Identification": "SoyFACEF",
         "Class" : ["Maiz", "Soybean"],
         "Type": [""],
         "Paper": "Two decades of fumigation data from the Soybean Free Air Concentration Enrichment facility",
@@ -10,22 +10,24 @@
         "Year": "2023",
         "URL": "https://databank.illinois.edu/datasets/IDB-6464604",
         "URL2": "",
+        "DOI": "https://doi.org/10.13012/B2IDB-3496460_V4",
         "Description": "",
         "Modifications": "",
-        "Status": ""
+        "Status": "archived"
     },{
-        "Name": "",
-        "Identification": "",
-        "Class" : [""],
+        "Name": "PlantWaterStatus_IrrigatedAlmonds_California",
+        "Identification": "PWSIAC",
+        "Class" : ["Almonds"],
         "Type": [""],
-        "Paper": "",
-        "Authors": "",
-        "Year": "",
-        "URL": "",
+        "Paper": "None",
+        "Authors": "Thomas and Knowles",
+        "Year": "2024",
+        "URL": "https://doi.org/10.5281/zenodo.13315553",
         "URL2": "",
-        "Description": "",
-        "Modifications": "",
-        "Status": ""
+		"DOI": "https://doi.org/10.5281/zenodo.13315553",
+        "Description": "Microtensiometers, scholander measurements and meteorology data from irrigated almost in california",
+        "Modifications": "None",
+        "Status": "archived"
     }
 	]
 }

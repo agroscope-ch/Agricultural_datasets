@@ -10,9 +10,10 @@
         "Year": "2016",
         "URL": "https://data.acfr.usyd.edu.au/ag/treecrops/2016-multifruit/",
         "URL2": "",
+		"DOI":"",
         "Description": "Small tilles of fruits in trees",
         "Modifications": "20240411: Was divided in val, train and test using the txt provides by authors",
-        "Status": "DONE"
+        "Status": "archived"
     },
     {
         "Name": "ACFR Orchard Fruit Dataset",
@@ -24,9 +25,10 @@
         "Year": "2016",
         "URL": "https://data.acfr.usyd.edu.au/ag/treecrops/2016-multifruit/",
         "URL2": "",
+		"DOI":"",
         "Description": "Small tilles of fruits in trees",
         "Modifications": "20240411: Was divided in val, train and test using the txt provides by authors",
-        "Status": "DONE"
+        "Status": "archived"
     },
     {
         "Name": "ACFR Orchard Fruit Dataset",
@@ -38,13 +40,14 @@
         "Year": "2016",
         "URL": "https://data.acfr.usyd.edu.au/ag/treecrops/2016-multifruit/",
         "URL2": "",
+		"DOI":"",
         "Description": "Small tilles of fruits in trees",
         "Modifications": "20240411: Was divided in val, train and test using the txt provides by authors",
-        "Status": "DONE"
+        "Status": "archived"
     },
     {
         "Name": "AppleScabFDs",
-        "Identification": "ASF",
+        "Identification": "AppleScabFDs",
         "Class" : ["fruit", "apple"],
         "Type": ["classification"],
         "Paper": "",
@@ -52,13 +55,14 @@
         "Year": "2021",
         "URL": "https://www.kaggle.com/datasets/projectlzp201910094/applescabfds",
         "URL2": "",
+		"DOI":"",
         "Description": "",
         "Modifications": "",
-        "Status": "Behind"
+        "Status": "archived"
     },
     {
         "Name": "AppleScabLDs",
-        "Identification": "ASL",
+        "Identification": "AppleScabLDs",
         "Class" : ["leaf", "apple"],
         "Type": ["classification"],
         "Paper": "",
@@ -66,13 +70,14 @@
         "Year": "2021",
         "URL": "https://www.kaggle.com/datasets/projectlzp201910094/applescablds",
         "URL2": "",
+		"DOI":"",
         "Description": "",
         "Modifications": "",
-        "Status": "Behind"
+        "Status": "archived"
     },
     {
         "Name": "Agroscope apple",
-        "Identification": "Agroscope_apple",
+        "Identification": "AGS_apple",
         "Class" : ["fruit", "apple"],
         "Type": ["object detection"],
         "Paper": "",
@@ -80,9 +85,10 @@
         "Year": "2024",
         "URL": "",
         "URL2": "",
+		"DOI":"",
         "Description": "Agroscope dataset for apple fruit counting",
         "Modifications": "Labels from ppt to txt",
-        "Status": "DONE"
+        "Status": "archived"
     },
     {
         "Name": "acfr-multifruit-2016",
@@ -94,6 +100,7 @@
         "Year": "2016",
         "URL": "http://data.acfr.usyd.edu.au/ag/treecrops/2016-multifruit/",
         "URL2": "",
+		"DOI":"",
         "Description": "The dataset was gathered by the agriculture team at the Australian Centre for Field Robotics",
         "Modifications": "Only apples were keep. The original dataset have circles as annotations"
     },
@@ -107,6 +114,7 @@
         "Year": "2019",
         "URL": "https://ieeexplore.ieee.org/document/8787818",
         "URL2": "10.1109/ACCESS.2019.2933062",
+		"DOI":"",
         "Description": "Blue berry detection on 293 images and instance segmentation on 7 images",
         "Modifications": "Annotation files were modified as were not done in VIA. Additionaly the instance segmentation pictures (7) were rotated as they dont match the provided pictures"
     },
@@ -120,6 +128,7 @@
         "Year": "2016",
         "URL": "hhttp://enddl22.net/wordpress/datasets/deepcrops-datasets-and-annotation-tool",
         "URL2": "",
+		"DOI":"",
         "Description": "Object detection on 7 species. Only three were downloaded (apple, capsicum and strawberry)",
         "Modifications": "Different size."
     },
@@ -133,6 +142,7 @@
         "Year": "2021",
         "URL": "https://pubmed.ncbi.nlm.nih.gov/34258341/",
         "URL2": "",
+		"DOI":"",
         "Description": "Instance segmentation in grape, specialy focus on downly mildew",
         "Modifications": "WAITING TO BE PROCESSED"
     },
@@ -146,8 +156,10 @@
         "Year": "2018",
         "URL": "",
         "URL2": "",
+		"DOI":"",
         "Description": "",
-        "Modifications": ""
+        "Modifications": "",
+		"Status":""
     },
     {
         "Name": "KFuji RGB-DS database",
@@ -159,12 +171,13 @@
         "Year": "2019",
         "URL": "http://www.grap.udl.cat/en/publications/KFuji_RGBDS_database.html",
         "URL2": "https://zenodo.org/record/3715991#.YrQqfNJByV4",
+		"DOI":"",
         "Description": "",
         "Modifications": "annotations were changed from x1-y1-widh-height to x1y1x2y2 format"
     },    
     {
         "Name": "laboro_tomato",
-        "Identification": "LT",
+        "Identification": "laboro_tomato",
         "Class" : ["fruit", "tomato"],
         "Type": ["object detection","instance segmentation"],
         "Paper": "",
@@ -172,9 +185,10 @@
         "Year": "2019",
         "URL": "https://github.com/laboroai/LaboroTomato",
         "URL2": "",
+		"DOI":"",
         "Description": " Tomatos (Normal and cherry) in three maturity status",
         "Modifications": "Added object detection in YOLOv5 Format",
-        "Status" : "DONE"
+        "Status" : "archived"
     },
     {
         "Name": "Minneapple",
@@ -186,6 +200,7 @@
         "Year": "2019",
         "URL": "https://github.com/nicolaihaeni/MinneApple",
         "URL2": "",
+		"DOI":"",
         "Description": "1000 apples tree images with more than 41k manual annotations",
         "Modifications": "DONE, USED"
     },
@@ -197,10 +212,12 @@
         "Paper": "",
         "Authors": "Santos et al",
         "Year":"2024",
-        "URL:": "https://www.redape.dados.embrapa.br/dataset.xhtml?persistentId=doi:10.48432/OI7BFG",
+        "URL": "https://www.redape.dados.embrapa.br/dataset.xhtml?persistentId=doi:10.48432/OI7BFG",
         "URL2":"",
+		"DOI":"",
         "Description": "Oranges in trees. include green oranges",
-        "Modifications": ""
+        "Modifications": "",
+		"Status":""
     },
     {
         "Name": "PApple_RGB-D-Size dataset",
@@ -212,6 +229,7 @@
         "Year": "2022",
         "URL": "http://www.grap.udl.cat/en/publications/PApple_RGB-D-Size.html",
         "URL2": "https://gofile-36514d3739.fr3.quickconnect.to/sharing/brPZduTyi",
+		"DOI":"",
         "Description": "",
         "Modifications": "annotations were changed from instance segmentation to object segmentation x1y1x2y2 format"
     },    
@@ -225,6 +243,7 @@
         "Year": "2020",
         "URL": "https://github.com/pratikkayal/PlantDoc-Dataset",
         "URL2": "https://public.roboflow.com/object-detection/plantdoc",
+		"DOI":"",
         "Description": "Disease detection on 13 plant species",
         "Modifications": "resized to 416 x 416 thanks to roboflow"
     },
@@ -238,8 +257,10 @@
         "Year": "2020",
         "URL": "https://www.kaggle.com/c/plant-pathology-2020-fgvc7",
         "URL2": "",
+		"DOI":"",
         "Description": "Disease detection in leaves of apple trees.",
-        "Modifications": ""
+        "Modifications": "",
+		"Status":""
     },
     {
         "Name": "Plant_phenotyping",
@@ -251,8 +272,10 @@
         "Year": "2014, 2015, 2017",
         "URL": "https://www.plant-phenotyping.org",
         "URL2": "",
+		"DOI":"",
         "Description": "3 Datasets for leaf instance segmentation on Arabidopsis and Tobacco",
-        "Modifications": ""
+        "Modifications": "",
+		"Status":""
     },
     {
         "Name": "PlantVillage",
@@ -264,8 +287,10 @@
         "Year": "2016",
         "URL": "https://data.mendeley.com/datasets/tywbtsjrjv/1",
         "URL2": "https://www.tensorflow.org/datasets/catalog/plant_village",
+		"DOI":"",
         "Description": "PlantVillage dataset consists of 54303 healthy and unhealthy leaf images divided into 38 categories by species and disease",
-        "Modifications": ""
+        "Modifications": "",
+		"Status":""
     },
     {
         "Name": "Rob2Pheno",
@@ -277,8 +302,10 @@
         "Year": "2021",
         "URL": "https://research.wur.nl/en/datasets/rob2pheno-annotated-tomato-image-dataset",
         "URL2": "",
+		"DOI":"",
         "Description": "123 RGBD pictures took with Realsense D435",
-        "Modifications": ""
+        "Modifications": "",
+		"Status":""
     },
     {
         "Name": "strawberry-semantic-segmentation",
@@ -290,8 +317,10 @@
         "Year": "NaN",
         "URL": "https://www.kaggle.com/datasets/woodiedudy/strawberry-segmentation-dataset",
         "URL2": "",
+		"DOI":"",
         "Description": "141 strawberries images with masks for berries, leaves, stems and flowers",
-        "Modifications": ""
+        "Modifications": "",
+		"Status":""
     },    
     {
         "Name": "strawberry-disease-detection-dataset",
@@ -303,8 +332,10 @@
         "Year": "2021",
         "URL": "https://www.kaggle.com/usmanafzaal/strawberry-disease-detection-dataset",
         "URL2": "",
+		"DOI":"",
         "Description": "2500 images for 7 diferent diseases in strawberry",
-        "Modifications": ""
+        "Modifications": "",
+		"Status":""
     },
         {
         "Name": "strawberry-dataset-for-object-detection",
@@ -316,6 +347,7 @@
         "Year": "2022",
         "URL": "https://zenodo.org/record/6126677#.YrQMe9JByV5",
         "URL2": "https://www.luke.fi/en/projects/poimintarobottieip-01",
+		"DOI":"",
         "Description": "813 images in two classes",
         "Modifications": "Reclassfied to 4 different classes"
     },
@@ -329,6 +361,7 @@
         "Year": "2021",
         "URL": "https://universe.roboflow.com/skripsie/strawberry.00/15",
         "URL2": "",
+		"DOI":"",
         "Description": "450 images in one class",
         "Modifications": "Reclassfied to 4 different classes"
     },    
@@ -342,6 +375,7 @@
         "Year": "2020",
         "URL": "https://strawdi.github.io/",
         "URL2": "",
+		"DOI":"",
         "Description": "3.1K images of strawberries on field",
         "Modifications": "DONE, USED"
     },
@@ -355,6 +389,7 @@
         "Year": "2020",
         "URL": "https://strawdi.github.io/",
         "URL2": "",
+		"DOI":"",
         "Description": "3.1K images of strawberries on field",
         "Modifications": "DONE, USED"
     },
@@ -368,8 +403,10 @@
         "Year": "2022",
         "URL": "https://www.kaggle.com/datasets/ercanavsar/images-of-strawberry-leaves-for-tipburn-detection",
         "URL2": "",
+		"DOI":"",
         "Description": "",
-        "Modifications": ""
+        "Modifications": "",
+		"Status":""
     },    
     {
         "Name": "tomatOD",
@@ -381,8 +418,10 @@
         "Year": "2021",
         "URL": "https://github.com/up2metric/tomatOD",
         "URL2": "",
+		"DOI":"",
         "Description": "277 images for 2418 annotated tomato fruits in three categories (1592 unripe, 395 semi-ripe, 431 fully ripe",
-        "Modifications": ""
+        "Modifications": "",
+		"Status":""
     },
     {
         "Name": "tomato_detection",
@@ -394,8 +433,10 @@
         "Year": "2020",
         "URL": "https://makeml.app/datasets/tomato",
         "URL2": "",
+		"DOI":"",
         "Description": "895 images for tomatoes without categories (class =1, tomatoes)",
-        "Modifications": ""
+        "Modifications": "",
+		"Status":""
     },
     {
         "Name": "tomato_leaves_disease",
@@ -407,8 +448,10 @@
         "Year": "2021",
         "URL": "https://www.kaggle.com/datasets/kaustubhb999/tomatoleaf",
         "URL2": "",
+		"DOI":"",
         "Description": "",
-        "Modifications": ""
+        "Modifications": "",
+		"Status":""
     },
     {
         "Name": "WGN_broccoli_RGBD",
@@ -420,8 +463,10 @@
         "Year": "2021",
         "URL": "https://data.4tu.nl/articles/dataset/Data_underlying_the_publication_Image-based_size_estimation_of_broccoli_heads_under_varying_degrees_of_occlusion/13603787",
         "URL2": "",
+		"DOI":"",
         "Description": "RGBD for annodal network",
-        "Modifications": ""
+        "Modifications": "",
+		"Status":""
     },
     {
         "Name": "WSU_apple",
@@ -433,6 +478,7 @@
         "Year": "2019",
         "URL": "https://rex.libraries.wsu.edu/esploro/outputs/dataset/Apple-Dataset-Benchmark-from-Orchard-Environment/99900502619401842#details",
         "URL2": "",
+		"DOI":"",
         "Description": "Apple Dataset Benchmark from Orchard Environment in Modern Fruiting Wall",
         "Modifications": "This dataset contain multiple datasets"
     },
@@ -446,8 +492,10 @@
         "Year": "2020",
         "URL": "https://rex.libraries.wsu.edu/esploro/outputs/dataset/Scifresh-Apple-Orignial-and-DepthFilter-RGB/99900501726801842",
         "URL2": "",
+		"DOI":"",
         "Description": "Scifresh Apple Orignial and DepthFilter RGB Images",
-        "Modifications": ""
+        "Modifications": "",
+		"Status":""
     },
     {
         "Name": "RumexWeeds",
@@ -459,8 +507,10 @@
         "Year": "2023",
         "URL": "https://dtu-pas.github.io/RumexWeeds/",
         "URL2": "https://data.dtu.dk/ndownloader/files/39268307",
+		"DOI":"",
         "Description": "Rumex detection and segmentation",
-        "Modifications": ""
+        "Modifications": "",
+		"Status": "archived"
     },
     {
         "Name": "ThermalMix",
@@ -472,8 +522,10 @@
         "Year": "2024",
         "URL": "https://zenodo.org/records/11065834",
         "URL2": "",
+		"DOI":"",
         "Description": "Thermal and RGB aligned",
-        "Modifications": ""
+        "Modifications": "",
+		"Status":""
     },
     {
         "Name": "FruitNeRF",
@@ -485,8 +537,10 @@
         "Year": "2024",
         "URL": "https://zenodo.org/records/10869455",
         "URL2": "",
+		"DOI":"",
         "Description": "2D and 3D",
-        "Modifications": "Divided in 2D and 3D"
+        "Modifications": "Divided in 2D and 3D",
+		"Status": "archived"
     },
     {
         "Name": "mva2023_birds",
@@ -498,12 +552,13 @@
         "Year": "2023",
         "URL": "https://github.com/IIM-TTIJ/MVA2023SmallObjectDetection4SpottingBirds?tab=readme-ov-file",
         "URL2": "https://github.com/kakitamedia/drone_dataset",
+		"DOI":"",
         "Description": "Bird detection in one categories",
         "Modifications": "This dataset had 3 datasets: train 1, train 2 and test. train one have more images that the documented, train 2 was correct and test have no annotations. Additionaly many of the images were obtained from  camera videos what make them no so usefull. Using embeding we subsample the dataset (train 1 and train 2) and change the labels to YOLO format",
-        "Status": "DONE"
+        "Status": "archived"
     },{
         "Name": "Agroscope insects",
-        "Identification": "Agroscope_insects",
+        "Identification": "AGS_insects",
         "Class" : ["insects"],
         "Type": ["object detection", "instance segmentation"],
         "Paper": "",
@@ -511,9 +566,10 @@
         "Year": "2024",
         "URL": "",
         "URL2": "",
+		"DOI":"",
         "Description": "Agroscope dataset for insect detection",
         "Modifications": "Splitted between train, test and evaluation. Mask to annotations, annotations to boxes",
-        "Status": "DONE"
+        "Status": "archived"
     },{
         "Name": "AmodalAppleSize_RGB-D",
         "Identification": "AmodalAppleSize_RGB-D",
@@ -524,6 +580,7 @@
         "Year": "2023",
         "URL": "https://dataverse.csuc.cat/dataset.xhtml?persistentId=doi:10.34810/data916",
         "URL2": "",
+		"DOI":"",
         "Description": "Gene masks for amodal segmentation of apples",
         "Modifications": "",
         "Status": ""
@@ -537,6 +594,7 @@
         "Year": "2023",
         "URL": "https://www.inf.uni-hamburg.de/en/inst/ab/cv/people/wilms/mad.html",
         "URL2": "",
+		"DOI":"",
         "Description": "",
         "Modifications": "",
         "Status": ""
@@ -550,6 +608,7 @@
         "Year": "2023",
         "URL": "https://github.com/pengyuchu/MSUAppleDatasetv2?tab=readme-ov-file",
         "URL2": "https://zenodo.org/records/7925397#.ZF0BVC_MJ9c",
+		"DOI":"",
         "Description": "",
         "Modifications": "",
         "Status": ""
@@ -563,6 +622,7 @@
         "Year": "",
         "URL": "",
         "URL2": "",
+		"DOI":"",
         "Description": "",
         "Modifications": "",
         "Status": "Not downloaded."
@@ -576,6 +636,7 @@
         "Year": "",
         "URL": "https://www.research-collection.ethz.ch/handle/20.500.11850/652840",
         "URL2": "",
+		"DOI":"",
         "Description": "",
         "Modifications": "",
         "Status": ""
@@ -589,35 +650,38 @@
         "Year": "",
         "URL": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5396602",
         "URL2": "",
+		"DOI":"",
         "Description": "",
         "Modifications": "",
         "Status": ""
     },{
         "Name": "",
         "Identification": "",
-        "Class" : ["Trunk", "apple", "leaf"],
+        "Class" : ["trunk", "apple", "leaf"],
         "Type": ["instance segmentation"],
         "Paper": "Individual Segmentation of Intertwined Apple Trees in a Row via Prompt Engineering",
         "Authors": "Metuarea et al",
         "Year": "2025",
         "URL": "",
         "URL2": "https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/DZBMAM",
+		"DOI":"",
         "Description": "",
         "Modifications": "",
         "Status": ""
     },{
-        "Name": "",
-        "Identification": "",
-        "Class" : [""],
-        "Type": [""],
+        "Name": "An annotated image dataset for small apple fruitlet detection in complex orchard environments",
+        "Identification": "AIDA_fruitlet",
+        "Class" : ["apple"],
+        "Type": ["instance segmentation"],
         "Paper": "",
-        "Authors": "",
-        "Year": "",
-        "URL": "",
+        "Authors": "Wang and Wang",
+        "Year": "2026",
+        "URL": "https://www.frontiersin.org/journals/plant-science/articles/10.3389/fpls.2025.1664972/full",
         "URL2": "",
-        "Description": "",
+		"DOI":"https://doi.org/10.3389/fpls.2025.1664972",
+        "Description": "Annotated RGB images from apple fruitlets",
         "Modifications": "",
-        "Status": ""
+        "Status": "archived"
     }
 ]
 }

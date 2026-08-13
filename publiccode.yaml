@@ -17,7 +17,7 @@ organisation:
 description:
   en:
     localisedName: Agricultural_datasets
-    shortDescription: Collection of datasets for either 2D/3D object detection or
+    shortDescription: Collection of datasets for either Timeseries/2D/3D object detection or
       segmentation, already  in FOLA (Agroscope internal network)
     longDescription: Collection of datasets for either image or 3D object detection
       or segmentation, that can be be download from the internet and are already

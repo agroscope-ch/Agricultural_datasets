@@ -577,15 +577,28 @@
         "Modifications": "",
         "Status": ""            
     },
-    
     {
-        "Name": "",
+        "Name": "deep_pheno_tree_apple",
         "Identification": "",   
+        "Class" :  "",
+        "Paper": "",
+        "Authors": "Metuarea et al",
+        "Year": "2026",
+        "URL": "https://entrepot.recherche.data.gouv.fr/dataset.xhtml?persistentId=doi:10.57745/NORPF1",
+        "URL2": "",
+        "Equipment": "",
+        "Description": "",
+        "Modifications": "",
+        "Status": ""            
+    },
+    {
+        "Name": "SEEmear: high-resolution georeferenced RGB-D data from apple orchard under palmette training system",
+        "Identification": "SEEmear",   
         "Class" :  "",
         "Paper": "",
         "Authors": "",
         "Year": "",
-        "URL": "",
+        "URL": "https://zenodo.org/records/17750202",
         "URL2": "",
         "Equipment": "",
         "Description": "",
